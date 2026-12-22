@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: Making a Service Team's Backlog Visible | Carmela's Portfolio</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .case-study { max-width: 760px; }
+        .case-study h3 { margin-top: 1.5rem; }
+        .case-study ul { margin: 0.5rem 0 1rem 1.25rem; line-height: 1.6; }
+        .glance { display: grid; grid-template-columns: max-content 1fr; gap: 0.35rem 1rem; margin: 1rem 0 1.5rem; }
+        .glance dt { font-weight: 600; }
+        .glance dd { margin: 0; }
+    </style>
+</head>
+<body>
+    <button id="darkModeToggle">🌙 Dark Mode</button>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">Carmela</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../projects.html">Projects</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header>
+        <div class="container">
+            <h1>Making a Service Team's Backlog Visible in Five Seconds</h1>
+            <p class="tagline">Case study · Airtable, Airtable Canvas · 16-hour build</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container case-study">
+            <h2>At a glance</h2>
+            <dl class="glance">
+                <dt>Client</dt><dd>A small service business that matches clients with specialists and handles sensitive client information</dd>
+                <dt>Team</dt><dd>A small operations team of three to four people</dd>
+                <dt>Engagement</dt><dd>16 funded hours over about six weeks</dd>
+                <dt>System</dt><dd>An existing Airtable base with 13 tables, over 300 fields and 25 automations</dd>
+                <dt>My role</dt><dd>Contract delivery engineer: planning, building, testing and hand-off</dd>
+            </dl>
+
+            <h3>The problem</h3>
+            <p>Every client inquiry lived in Airtable, but nobody could tell at a glance which clients were waiting too long. Request statuses were updated by hand with buttons that often failed, so the pipeline drifted out of date. Leadership wanted a five-second check. The people doing the matching wanted one screen that showed who needed them next.</p>
+
+            <h3>What I built</h3>
+            <ul>
+                <li><strong>A leadership dashboard</strong> with late counts by stage and a goal of zero. Each count opens the list behind it, longest-waiting first.</li>
+                <li><strong>A matching workspace</strong> for the coordinators: a "needs us" queue showing each client's assigned specialists, their replies, time in stage and last contact on one screen.</li>
+                <li><strong>Response targets per stage</strong>, editable by the team, with clients waiting on themselves kept off the late list.</li>
+                <li><strong>Automatic status updates.</strong> A request's status now follows its linked specialists, replacing three unreliable button automations.</li>
+                <li><strong>A one-click "Mark contacted"</strong> that records who replied and when, and restarts the clock.</li>
+            </ul>
+
+            <h3>How I worked</h3>
+            <ul>
+                <li><strong>Logic in the base, not the pages.</strong> Every number is an Airtable field the team can inspect. The pages only display it.</li>
+                <li><strong>Test records only.</strong> Live billing automations meant one wrong link could create real records, so every test ran on flagged test data.</li>
+                <li><strong>A rollback for every change.</strong> Each change went into a build log with why it was made, how it was tested and how to undo it.</li>
+                <li><strong>Hour-sized tasks and a checkpoint.</strong> Work was planned in tasks of an hour or less, with a check-in at hour 10.</li>
+            </ul>
+
+            <h3>What went wrong, and what I did</h3>
+            <p><strong>A silent automation failure.</strong> A safeguard I added used "is" where it needed "is none of." Nothing errored, and nothing ran. A read-only check of the run history caught it within minutes, before any update was missed. Now I check run history after every publish, not just the settings.</p>
+            <p><strong>Names that didn't match.</strong> Specialist replies came in through a form where each person typed their own name. About one in five didn't match their profile, so real replies showed as "not proposed." I made the matching rule tolerant of middle names, nicknames and spacing, and added an "other names" field the team can maintain. The lasting fix, a dropdown on the reply form, went to the backlog.</p>
+
+            <h3>Results</h3>
+            <ul>
+                <li>Status mismatches across about 360 requests fell from 84 to 23, all with known causes.</li>
+                <li>The team retired the manual status buttons and works from the queue.</li>
+                <li>Leadership can see in one view which clients have waited longest, and when anyone last reached out.</li>
+                <li>Delivered within the 16 hours, with a hand-off guide, FAQ, five-minute walkthrough video and full build log.</li>
+            </ul>
+
+            <h3>What I'd do next time</h3>
+            <ul>
+                <li>Confirm any rule that changes how people move records with the people who move them, not only the approver.</li>
+                <li>Join records on IDs from the start, instead of matching typed names.</li>
+                <li>Leave a short handover note on open threads before time off, not just an auto-reply.</li>
+            </ul>
+
+            <p><a href="../projects.html" class="btn">Back to Projects</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Carmela Montenegro. Learning & Building.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

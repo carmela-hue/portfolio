@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study: An Executive Funding Dashboard for a Global Nonprofit | Carmela's Portfolio</title>
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .case-study { max-width: 760px; }
+        .case-study h3 { margin-top: 1.5rem; }
+        .case-study ul { margin: 0.5rem 0 1rem 1.25rem; line-height: 1.6; }
+        .glance { display: grid; grid-template-columns: max-content 1fr; gap: 0.35rem 1rem; margin: 1rem 0 1.5rem; }
+        .glance dt { font-weight: 600; }
+        .glance dd { margin: 0; }
+    </style>
+</head>
+<body>
+    <button id="darkModeToggle">🌙 Dark Mode</button>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">Carmela</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../projects.html">Projects</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header>
+        <div class="container">
+            <h1>Giving a Nonprofit's Leadership One View of Millions in Funding Requests</h1>
+            <p class="tagline">Case study · Airtable, Airtable Sync, Interfaces, Claude</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container case-study">
+            <h2>At a glance</h2>
+            <dl class="glance">
+                <dt>Client</dt><dd>An international children's nonprofit funding programs across several regions</dd>
+                <dt>Audience</dt><dd>Executive leadership and board-level viewers</dd>
+                <dt>System</dt><dd>A production Airtable base with separate request tables per region plus live email and exchange-rate automations</dd>
+                <dt>My role</dt><dd>Contract delivery engineer: data design, privacy review, build, testing and hand-off</dd>
+            </dl>
+
+            <h3>The problem</h3>
+            <p>Field staff submit funding requests, reports and stories into one production base. Leadership had no single place to see how many requests had come in, how much was asked for, how much had gone out and what was still open. The base also held sensitive material, such as children's stories, photos and emergency details, that executives didn't need and shouldn't see.</p>
+
+            <h3>What I built</h3>
+            <ul>
+                <li><strong>A separate executive base</strong>, synced one way from production. Nothing in it can change production or its automations.</li>
+                <li><strong>An executive dashboard</strong> with three headline totals (requests, USD requested, USD disbursed), a by-region table and open-request lists per region, including a list of infrastructure requests.</li>
+                <li><strong>One status language across regions.</strong> Each region tracked status differently. Formulas group them into Open, Committed, Disbursed and Excluded, and flag any new status as "Unmapped" instead of silently dropping it.</li>
+                <li><strong>USD amounts everywhere.</strong> Entered USD is used when present. Otherwise local currency is converted from the exchange-rate table, with a field showing which source was used.</li>
+                <li><strong>A six-figure sanity check</strong> that flags any request in the six figures before anyone quotes a total.</li>
+                <li><strong>Automations</strong> that link each new synced request to its region, so totals stay current with no manual work.</li>
+                <li><strong>Read-only AI access.</strong> Leadership can ask Claude plain-English questions about the data through a read-only account.</li>
+            </ul>
+
+            <h3>How I worked</h3>
+            <ul>
+                <li><strong>Privacy first.</strong> I switched the sync to specific fields only and removed names, stories, receipts, photos, staff notes and feedback. One field stayed at the client's request and is kept off the dashboard.</li>
+                <li><strong>Production untouched.</strong> All formulas and automations live in the executive base. No production fields were added.</li>
+                <li><strong>Least-privilege access.</strong> Dashboard viewers can't open records or edit. I documented why AI tools must use a read-only account: hidden fields are still readable by anything connected to the base.</li>
+                <li><strong>Built to be checked.</strong> Each region has a Health Check view. An empty view means everything is working.</li>
+            </ul>
+
+            <h3>What went wrong, and what I did</h3>
+            <p><strong>"Disbursed" meant two things.</strong> After hand-off, a reconciliation showed the dashboard's disbursed total ran millions above actual wires. The dashboard summed the <em>requested</em> amount on requests marked Disbursed, not the money wired. Most of the gap came from one multimillion-dollar request the client had confirmed as correct. I documented the difference and the option to drive the total from wire records instead.</p>
+            <p><strong>Silent failure points.</strong> The sync ran on one staff member's account, and automation failure emails went to me, the builder. Either could break the dashboard with no one at the client noticing. I flagged both in an ownership table with a named owner and a hand-off to-do list.</p>
+            <p><strong>Stale exchange rates.</strong> The conversion rates hadn't been refreshed in over two years. I labeled every converted amount with its source and gave the refresh a named owner and cadence.</p>
+
+            <h3>Results</h3>
+            <ul>
+                <li>Leadership sees every funding request, millions requested and disbursed across all regions in one view, updated automatically.</li>
+                <li>Sensitive fields were removed from the copy entirely, not just hidden.</li>
+                <li>Delivered with a hand-off guide covering how every number is calculated, access and AI safety, health checks, and what changes in production would break the dashboard.</li>
+            </ul>
+
+            <h3>What I'd do next time</h3>
+            <ul>
+                <li>Agree on what each headline number means, such as requested versus wired, before building it.</li>
+                <li>Run the sync and automations from a client-owned account from day one.</li>
+                <li>Reconcile dashboard totals against the source of truth before hand-off, not after.</li>
+            </ul>
+
+            <p><a href="../projects.html" class="btn">Back to Projects</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Carmela Montenegro. Learning & Building.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

@@ -6,7 +6,7 @@ I build no-code and low-code operations systems with Airtable, Zapier and Claude
 
 ## Projects by topic
 
-Click a topic to open it. Some projects appear under more than one topic. Client names and identifying details are left out on purpose.
+Click a topic to open it. The [live Projects page](https://carmela-hue.github.io/portfolio/projects.html) has the same topics as a filter dropdown. Some projects appear under more than one topic. Client names and identifying details are left out on purpose.
 
 <details open>
 <summary><b>Case studies (2)</b></summary>
@@ -30,7 +30,7 @@ Click a topic to open it. Some projects appear under more than one topic. Client
 </details>
 
 <details>
-<summary><b>Automation (4)</b></summary>
+<summary><b>Automation (5)</b></summary>
 
 | Project | Tools | What it shows |
 |---|---|---|
@@ -38,6 +38,7 @@ Click a topic to open it. Some projects appear under more than one topic. Client
 | [Nonprofit executive funding dashboard](https://carmela-hue.github.io/portfolio/case-studies/nonprofit-executive-funding-dashboard.html) | Airtable automations | New synced requests linked to their region automatically |
 | [Automating events into Google Calendar](https://www.loom.com/share/42f16a52fce94d90a34de6b428ad1df7) | Zapier | Events created in Google Calendar without manual entry |
 | [Survey results to email flow](https://www.loom.com/share/b97edbb6bf1e4925931b1accdf3420c9) | ScoreApp, Attio | Survey results turned into follow-up emails |
+| [Scholarship cycle](https://www.loom.com/share/693deda4767d43d5b041f3d0758adfce) | Miro | Mapping the steps of a scholarship cycle for automation |
 
 </details>
 

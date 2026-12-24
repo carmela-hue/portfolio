@@ -31,17 +31,34 @@
     </header>
 
  
+    <!-- Topic Filter -->
+    <section class="section filter-section">
+        <div class="container filter-bar">
+            <label for="topicFilter">Filter by topic</label>
+            <select id="topicFilter">
+                <option value="all">All projects</option>
+                <option value="case-study">Case studies</option>
+                <option value="airtable">Airtable</option>
+                <option value="automation">Automation</option>
+                <option value="ai">AI and Claude</option>
+                <option value="workflow-design">Workflow design</option>
+                <option value="coding">Coding</option>
+            </select>
+            <span id="filterCount" class="filter-count" aria-live="polite"></span>
+        </div>
+    </section>
+
     <!-- Projects Section -->
     <section id="projects" class="section">
         <div class="container">
             <h2>Projects</h2>
             <div class="projects-grid">
-                <div class="project-card">
+                <div class="project-card" data-topics="coding">
                     <h3>Task Manager CLI</h3>
                     <p>A Python command-line tool to manage daily tasks and save them to JSON.</p>
                     <a href="https://github.com/carmela-hue/portfolio" class="btn">View Project</a>
                 </div>
-                <div class="project-card">
+                <div class="project-card" data-topics="coding">
 <h3>My Portfolio Website</h3>
 <p>A beautiful, responsive portfolio website with dark mode, built with HTML, CSS, and JavaScript. Features include smooth scrolling and a dark/light mode toggle.</p>
 <a href="https://github.com/carmela-hue/portfolio" class="btn">View Project</a>                </div>
@@ -54,37 +71,37 @@
         <div class="container">
             <h2>Workflow Projects</h2>
             <div class="projects-grid">
-                <div class="project-card">
+                <div class="project-card" data-topics="case-study airtable automation ai">
                     <h3>Nonprofit Executive Funding Dashboard</h3>
                     <p><strong>Category:</strong> Case Study, Executive Dashboard<br><strong>Tools:</strong> Airtable, Airtable Sync, Claude</p>
                     <a href="case-studies/nonprofit-executive-funding-dashboard.html" class="btn">Read Case Study</a>
                 </div>
-                <div class="project-card">
+                <div class="project-card" data-topics="case-study airtable automation">
                     <h3>Service Team Inquiry Tracking</h3>
                     <p><strong>Category:</strong> Case Study, Operations Dashboard<br><strong>Tools:</strong> Airtable, Airtable Canvas</p>
                     <a href="case-studies/service-team-inquiry-tracking.html" class="btn">Read Case Study</a>
                 </div>
-                <div class="project-card">
+                <div class="project-card" data-topics="automation">
                     <h3>Automating Events into G Calendar</h3>
                     <p><strong>Category:</strong> Automation Workflow<br><strong>Tools:</strong> Zapier</p>
                     <a href="https://www.loom.com/share/42f16a52fce94d90a34de6b428ad1df7" class="btn" target="_blank" rel="noopener">Watch Walkthrough</a>
                 </div>
-                <div class="project-card">
+                <div class="project-card" data-topics="automation workflow-design">
                     <h3>Scholarship Cycle</h3>
                     <p><strong>Category:</strong> Automation Workflow<br><strong>Tools:</strong> Miro</p>
                     <a href="https://www.loom.com/share/693deda4767d43d5b041f3d0758adfce" class="btn" target="_blank" rel="noopener">Watch Walkthrough</a>
                 </div>
-                <div class="project-card">
+                <div class="project-card" data-topics="automation">
                     <h3>Survey Results to Email Flow</h3>
                     <p><strong>Category:</strong> Automation Workflow<br><strong>Tools:</strong> ScoreApp, Attio.io</p>
                     <a href="https://www.loom.com/share/b97edbb6bf1e4925931b1accdf3420c9" class="btn" target="_blank" rel="noopener">Watch Walkthrough</a>
                 </div>
-                <div class="project-card">
+                <div class="project-card" data-topics="workflow-design">
                     <h3>Client Management Workflow</h3>
                     <p><strong>Category:</strong> Workflow Design<br><strong>Tools:</strong> Miro</p>
                     <a href="https://miro.com/app/board/uXjVITdHBJs=/?share_link_id=650140631140" class="btn" target="_blank" rel="noopener">View Board</a>
                 </div>
-                <div class="project-card">
+                <div class="project-card" data-topics="airtable">
                     <h3>Smartsuite to Airtable Migration</h3>
                     <p><strong>Category:</strong> Migration, Database<br><strong>Tools:</strong> Airtable</p>
                     <a href="https://www.loom.com/share/f06f2721e82a43498086fb3142a73a0d" class="btn" target="_blank" rel="noopener">Watch Walkthrough</a>

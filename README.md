@@ -61,6 +61,16 @@ Click a topic to open it. The [live Projects page](https://carmela-hue.github.io
 
 </details>
 
+<details>
+<summary><b>Process design (2)</b></summary>
+
+| Project | Tools | What it shows |
+|---|---|---|
+| [Scholarship cycle](https://www.loom.com/share/693deda4767d43d5b041f3d0758adfce) | Miro | Mapping a scholarship cycle end to end |
+| [Client management workflow](https://miro.com/app/board/uXjVITdHBJs=/?share_link_id=650140631140) | Miro | Designing a client management process |
+
+</details>
+
 ## How I work
 
 - **Logic lives in the database.** Every number on a dashboard is a field the team can inspect, not math hidden in a page.

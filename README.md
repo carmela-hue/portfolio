@@ -4,24 +4,61 @@ I build no-code and low-code operations systems with Airtable, Zapier and Claude
 
 **Live site:** https://carmela-hue.github.io/portfolio/
 
-## Case studies
+## Projects by topic
 
-Client names and identifying details are left out on purpose.
+Click a topic to open it. Some projects appear under more than one topic. Client names and identifying details are left out on purpose.
 
-| Case study | Tools | What it shows |
+<details open>
+<summary><b>Case studies (2)</b></summary>
+
+| Project | Tools | What it shows |
 |---|---|---|
-| [Giving a Nonprofit's Leadership One View of Millions in Funding Requests](https://carmela-hue.github.io/portfolio/case-studies/nonprofit-executive-funding-dashboard.html) | Airtable, Airtable Sync, Interfaces, Claude | A privacy-first executive dashboard synced one way from production, with currency conversion and health checks |
-| [Making a Service Team's Backlog Visible in Five Seconds](https://carmela-hue.github.io/portfolio/case-studies/service-team-inquiry-tracking.html) | Airtable, Airtable Canvas | A 16-hour build: a leadership dashboard, a matching queue and automatic status updates inside an existing base |
+| [Nonprofit executive funding dashboard](https://carmela-hue.github.io/portfolio/case-studies/nonprofit-executive-funding-dashboard.html) | Airtable, Airtable Sync, Interfaces, Claude | A privacy-first executive dashboard synced one way from production, with currency conversion and health checks |
+| [Service team inquiry tracking](https://carmela-hue.github.io/portfolio/case-studies/service-team-inquiry-tracking.html) | Airtable, Airtable Canvas | A 16-hour build: a leadership dashboard, a matching queue and automatic status updates inside an existing base |
 
-## Workflow walkthroughs
+</details>
 
-| Project | Tools | Link |
+<details>
+<summary><b>Airtable (3)</b></summary>
+
+| Project | Tools | What it shows |
 |---|---|---|
-| Automating Events into Google Calendar | Zapier | [Walkthrough](https://www.loom.com/share/42f16a52fce94d90a34de6b428ad1df7) |
-| Scholarship Cycle | Miro | [Walkthrough](https://www.loom.com/share/693deda4767d43d5b041f3d0758adfce) |
-| Survey Results to Email Flow | ScoreApp, Attio | [Walkthrough](https://www.loom.com/share/b97edbb6bf1e4925931b1accdf3420c9) |
-| Client Management Workflow | Miro | [Board](https://miro.com/app/board/uXjVITdHBJs=/?share_link_id=650140631140) |
-| Smartsuite to Airtable Migration | Airtable | [Walkthrough](https://www.loom.com/share/f06f2721e82a43498086fb3142a73a0d) |
+| [Nonprofit executive funding dashboard](https://carmela-hue.github.io/portfolio/case-studies/nonprofit-executive-funding-dashboard.html) | Airtable, Airtable Sync, Interfaces | One-way sync, cross-region status mapping and USD conversion |
+| [Service team inquiry tracking](https://carmela-hue.github.io/portfolio/case-studies/service-team-inquiry-tracking.html) | Airtable, Airtable Canvas | SLA formulas, status automations and two Canvas pages |
+| [Smartsuite to Airtable migration](https://www.loom.com/share/f06f2721e82a43498086fb3142a73a0d) | Airtable | Moving a working system from Smartsuite into Airtable |
+
+</details>
+
+<details>
+<summary><b>Automation (4)</b></summary>
+
+| Project | Tools | What it shows |
+|---|---|---|
+| [Service team inquiry tracking](https://carmela-hue.github.io/portfolio/case-studies/service-team-inquiry-tracking.html) | Airtable automations | Status updates that follow linked records, with a guard against backward moves |
+| [Nonprofit executive funding dashboard](https://carmela-hue.github.io/portfolio/case-studies/nonprofit-executive-funding-dashboard.html) | Airtable automations | New synced requests linked to their region automatically |
+| [Automating events into Google Calendar](https://www.loom.com/share/42f16a52fce94d90a34de6b428ad1df7) | Zapier | Events created in Google Calendar without manual entry |
+| [Survey results to email flow](https://www.loom.com/share/b97edbb6bf1e4925931b1accdf3420c9) | ScoreApp, Attio | Survey results turned into follow-up emails |
+
+</details>
+
+<details>
+<summary><b>AI and Claude (1)</b></summary>
+
+| Project | Tools | What it shows |
+|---|---|---|
+| [Nonprofit executive funding dashboard](https://carmela-hue.github.io/portfolio/case-studies/nonprofit-executive-funding-dashboard.html) | Claude | Read-only AI access so leadership can ask plain-English questions about the data |
+
+</details>
+
+<details>
+<summary><b>Workflow design (2)</b></summary>
+
+| Project | Tools | What it shows |
+|---|---|---|
+| [Scholarship cycle](https://www.loom.com/share/693deda4767d43d5b041f3d0758adfce) | Miro | Mapping a scholarship cycle end to end |
+| [Client management workflow](https://miro.com/app/board/uXjVITdHBJs=/?share_link_id=650140631140) | Miro | Designing a client management process |
+
+</details>
 
 ## How I work
 
